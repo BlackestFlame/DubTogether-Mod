@@ -2,7 +2,10 @@
 
 Подгоняйте записанный голос под движения губ персонажа, выбирайте эффекты и настраивайте звучание каждой реплики прямо на экране записи.
 
-**[Скачать мод для Windows (ZIP)](https://github.com/BlackestFlame/DubTogether-Mod/raw/refs/heads/main/DubTogether-Mod.zip)**
+- [Сдвиг записи (ZIP)](https://github.com/BlackestFlame/DubTogether-Mod/raw/refs/heads/main/DubTogether-LipSync.zip)
+- [Эффекты голоса (ZIP)](https://github.com/BlackestFlame/DubTogether-Mod/raw/refs/heads/main/DubTogether-VoiceEffects.zip)
+- [Громкость и бас (ZIP)](https://github.com/BlackestFlame/DubTogether-Mod/raw/refs/heads/main/DubTogether-Volume-Bass.zip)
+- [Все три мода (ZIP)](https://github.com/BlackestFlame/DubTogether-Mod/raw/refs/heads/main/DubTogether-Mod.zip)
 
 ## Что добавляет мод
 
@@ -16,12 +19,14 @@
 
 ## Установка через Steam
 
-1. Закройте Dub Together и скачайте **DubTogether-Mod.zip** по ссылке вверху страницы.
+1. Закройте Dub Together и скачайте один или несколько архивов из списка выше.
 2. В библиотеке Steam нажмите правой кнопкой на **Dub Together → Управление → Просмотреть локальные файлы**.
 3. Распакуйте **содержимое** ZIP в открывшуюся папку. Рядом с `DubTogether.exe` должны оказаться `override.cfg` и папка `LipSync`.
 4. Запустите игру обычной кнопкой **«Играть»** в Steam и запишите реплику. На экране появятся регуляторы.
 
 При обновлении предыдущей версии этого мода подтвердите замену его файлов. Если `override.cfg` уже используется другими модами, сохраните копию и объедините записи раздела `[autoload]`. Этот мод задаёт собственную запись `VoiceFx`.
+
+Архивы можно распаковывать в любом порядке с заменой общих файлов. Чтобы отключить отдельную функцию, закройте игру и удалите из `LipSync` её файл: `lipsync.enabled` для сдвига, `effects.enabled` для эффектов или `mixer.enabled` для громкости и баса. При переходе со старой общей версии распакуйте только нужные архивы. Если ранее установлена новая полная версия, удалите ненужные `.enabled`.
 
 ## Удаление
 
