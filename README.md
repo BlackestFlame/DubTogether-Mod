@@ -2,7 +2,7 @@
 
 Подгоняйте записанный голос под движения губ персонажа, выбирайте эффекты и настраивайте звучание каждой реплики прямо на экране записи.
 
-**[Скачать мод для Windows (ZIP)](https://github.com/BlackestFlame/DubTogether-Mod/raw/refs/heads/main/DubTogether-Mod.zip)**
+**[Скачать мод (ZIP)](https://github.com/BlackestFlame/DubTogether-Mod/raw/refs/heads/main/DubTogether-Mod.zip)**
 
 ## Что добавляет мод
 
@@ -37,4 +37,4 @@
 
 **Если вы объединяли настройки с другими модами**, сохраните общий `override.cfg`. Удалите папку `LipSync`, а в разделе `[autoload]` общего файла уберите строки, в которых указан путь `res://LipSync/`. Если при установке вы заменили строку `VoiceFx` другого мода, верните её из резервной копии.
 
-Неофициальный мод для версии Dub Together из Steam под Windows.
+Неофициальный мод для версии Dub Together из Steam.
