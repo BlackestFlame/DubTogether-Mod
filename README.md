@@ -5,7 +5,8 @@
 - [Сдвиг записи (ZIP)](https://github.com/BlackestFlame/DubTogether-Mod/raw/refs/heads/main/DubTogether-LipSync.zip)
 - [Эффекты голоса (ZIP)](https://github.com/BlackestFlame/DubTogether-Mod/raw/refs/heads/main/DubTogether-VoiceEffects.zip)
 - [Громкость и бас (ZIP)](https://github.com/BlackestFlame/DubTogether-Mod/raw/refs/heads/main/DubTogether-Volume-Bass.zip)
-- [Все три мода (ZIP)](https://github.com/BlackestFlame/DubTogether-Mod/raw/refs/heads/main/DubTogether-Mod.zip)
+- [Перезапись участка (ZIP)](https://github.com/BlackestFlame/DubTogether-Mod/raw/refs/heads/main/DubTogether-Punch.zip)
+- [Полная сборка (ZIP)](https://github.com/BlackestFlame/DubTogether-Mod/raw/refs/heads/main/DubTogether-Mod.zip)
 
 ## Что добавляет мод
 
@@ -16,6 +17,10 @@
 | Громкость и бас | Справа от основных кнопок находятся два вертикальных регулятора. Громкость регулируется от −12 до +18 дБ, бас — от 0 до +18 дБ. Отпустите ползунок, чтобы применить настройку к выбранной реплике. |
 
 «Сброс» рядом со сдвигом возвращает реплику на исходное место. «Сброс звука» под вертикальными регуляторами возвращает громкость и бас к 0 дБ. Сдвиг и обработка звука сохраняются при экспорте готового видео.
+
+## Перезапись слова или участка
+
+Запишите дубль и выделите мышью участок на звуковой волне. Нажмите **Перезаписать участок**. Через секунду начнётся запись с микрофона на длину выделения. После записи прослушайте результат штатной кнопкой. **Отменить замену** восстанавливает предыдущую версию реплики. Чтобы отключить этот мод, удалите `LipSync/punch.enabled` при закрытой игре.
 
 ## Установка через Steam
 
